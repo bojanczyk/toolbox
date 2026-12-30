@@ -68,13 +68,11 @@
 \renewcommand{\chapter}[1]{%
   \cleardoublepage%
   \thispagestyle{empty}%  
-  \pdfbookmark[chapter]{##1}{chapter.\thechapter}%  
   \realchapter{##1}\label{section.\thesection}%
   \thispagestyle{empty}%
   \label{chapter.\thechapter}%
 }%
 \renewcommand{\section}[1]{%there is a problem when there is a pagebreak just before the section, then the bookmark points to the previous page
-  \pdfbookmark[section]{##1}{section.\thesection}%  
   \realsection{##1}\label{section.\thesection}%
 }%
 \cleardoublepage%
